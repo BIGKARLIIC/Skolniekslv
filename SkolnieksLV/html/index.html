@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+    <!-- 
+        Faila nosaukums: index.html
+        Autors: [Jūsu vārds]
+        Mērķis: Galvenā lapa ar lietotāja pieteikšanās un reģistrēšanās iespējām.
+        Apraksts: Šis HTML fails nodrošina saskarni lietotājiem, lai tie varētu pieteikties vai reģistrēties sistēmā. 
+                  Iekļauta pamata struktūra un sasaistīta ar CSS un JavaScript failiem.
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkolnieksLV</title>
+    <!-- Stila fails, kas nodrošina lapas noformējumu -->
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <!-- Galvenais virsraksts -->
+    <div class="title">
+        <h1>SKOLNIEKS</h1>
+    </div>
+
+    <!-- Konteiners, kurā atrodas formas -->
+    <div class="container">
+        <!-- Pieteikšanās formas virsraksts -->
+        <h2 id="form-title">Pieteikties</h2>   
+
+        <!-- Pieteikšanās forma -->
+        <form id="loginForm">
+            <!-- E-pasta ievades lauks -->
+            <label for="email">E-pasts</label>
+            <input type="email" id="email" name="email" required>
+            
+            <!-- Paroles ievades lauks -->
+            <label for="password">Parole</label>
+            <input type="password" id="password" name="password" required>
+            
+            <!-- Pieteikšanās pogas elements -->
+            <button type="submit">Pieteikties</button>
+            
+            <!-- Paziņojuma elements, kurā tiks parādīti ziņojumi -->
+            <p id="message"></p>
+        </form>
+
+        <!-- Reģistrēšanās forma (sākotnēji paslēpta) -->
+        <form id="registerForm" style="display: none;">
+            <!-- Reģistrēšanās e-pasta ievades lauks -->
+            <label for="register-email">E-pasts</label>
+            <input type="email" id="register-email" name="register-email" required>
+            
+            <!-- Reģistrēšanās paroles ievades lauks -->
+            <label for="register-password">Parole</label>
+            <input type="password" id="register-password" name="register-password" required>
+            
+            <!-- Reģistrēšanās pogas elements -->
+            <button type="submit">Reģistrēties</button>
+            
+            <!-- Paziņojuma elements, kurā tiks parādīti reģistrēšanās ziņojumi -->
+            <p id="register-message"></p>
+        </form>
+
+        <!-- Poga formas maiņai starp "Pieteikties" un "Reģistrēties" -->
+        <button id="toggleForm">Neesi reģistrējies?</button>
+    </div>
+
+    <!-- JavaScript failu sasaistīšana -->
+    <!-- scripts.js: Nodrošina formas pārslēgšanu un darbību -->
+    <script src="../js/scripts.js"></script>
+    <!-- validation.js: Validācijas funkcijas lietotāja ievadītajiem datiem -->
+    <script src="../js/validation.js"></script>
+</body>
+</html>

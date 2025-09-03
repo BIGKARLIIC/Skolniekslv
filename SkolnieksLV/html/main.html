@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- 
+        Faila nosaukums: main.html
+        Autors: Kārlis Mālnieks
+        Mērķis: Galvenā sistēmas lapa, kas nodrošina piekļuvi dažādām sadaļām, izmantojot sānjoslu. 
+        Apraksts: Lapa apvieno vairākas funkcionalitātes, piemēram, kalendāru, stundu sarakstu, vērtējumus, ziņas, lietotāja profilu un iestatījumus. 
+                  Tā ietver vairākus CSS un JavaScript failus, kas nepieciešami katrai sadaļai.
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Main Page - SkolnieksLV</title>
+
+    <!-- CSS faili dažādu sadaļu noformējumam -->
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/tabs.css">
+    <link rel="stylesheet" href="../css/kalendars.css">
+    <link rel="stylesheet" href="../css/schedule.css">
+    <link rel="stylesheet" href="../css/marks.css">
+    <link rel="stylesheet" href="../css/messages.css">
+    <link rel="stylesheet" href="../css/user.css">
+    <link rel="stylesheet" href="../css/settings.css">
+
+    <!-- JavaScript faili dažādu sadaļu funkcionalitātei -->
+    <script defer src="../js/main.js"></script>
+    <script defer src="../js/kalendars.js"></script>
+    <script defer src="../js/schedule.js"></script>
+    <script defer src="../js/marks.js"></script>
+    <script defer src="../js/messages.js"></script>
+    <script defer src="../js/get_header.js"></script>
+    <script defer src="../js/user.js"></script>
+    <script defer src="../js/settings.js"></script>
+    <script defer src="../js/validation.js"></script>
+</head>
+<body>
+    <!-- 
+        Galvenes elements, kas attēlo sistēmas nosaukumu
+    -->
+    <div id="header" class="header">
+        SKOLNIEKS
+    </div>
+
+    <!-- Galvenais konteiners, kurā ietilpst sānjosla un saturs -->
+    <div class="main-container">
+        <!-- Sānjosla ar pogām dažādu sadaļu izvēlei -->
+        <div class="sidebar">
+            <!-- Katras sadaļas poga ar datu atribūtu identificēšanai -->
+            <button data-content="feed" aria-label="Feed">Plūsma</button>
+            <button data-content="calendar" aria-label="Calendar">Kalendārs</button>
+            <button data-content="schedule" aria-label="Class Schedule">Stundu Saraksts</button>
+            <button data-content="marks" aria-label="Grades">Vērtējumi</button>
+            <button data-content="messages" aria-label="Messages">Ziņas</button>
+            <button data-content="user" aria-label="User Profile">Lietotājs</button>
+            <button data-content="settings" aria-label="Settings">Iestatījumi</button>
+            <!-- Izrakstīšanās poga -->
+            <button id="logout" aria-label="Logout">Iziet</button>
+        </div>
+
+        <!-- Saturs, kas dinamiski mainās atkarībā no izvēlētās sadaļas -->
+        <div class="content">
+            <div id="content-container">
+                <!-- Šeit tiek ielādēts katras sadaļas saturs, izmantojot JavaScript -->
+            </div>
+        </div>
+    </div>
+</body>
+</html>
